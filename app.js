@@ -10,8 +10,7 @@ async function loadRegistry() {
 
   // TODO 3: Create a DOMParser and parse xmlText as "application/xml".
   const parser = new DOMParser();
-  xmlDocument = Use xmlDocument.querySelector("parsererror");
-
+xmlDocument = parser.parseFromString(xmlText, "application/xml");
     
 
 
