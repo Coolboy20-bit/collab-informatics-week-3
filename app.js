@@ -40,13 +40,13 @@ function renderPatients() {
     //If the filter is stable, skip critical patients.
     //he return skips only the current patient in the forEach() loop.
 
-    const card = document.createElement("article");
-    card.className = "patient-card";
-    card.dataset.status = status;
-    if (filter.value !== "all" && status !== filter.value) {
+if (filter.value !== "all" && status !== filter.value) {
     return;
 }
-}
+
+const card = document.createElement("article");
+card.className = "patient-card";
+card.dataset.status = status;
 
     const name = document.createElement("h3");
     // TODO 7: Read the name element and assign it with textContent.
