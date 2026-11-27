@@ -44,8 +44,9 @@ function renderPatients() {
     const card = document.createElement("article");
     card.className = "patient-card";
     card.dataset.status = status;
-    if (serviceName !== "all" && status !== serviceName) {
+    if (filter.value !== "all" && status !== filter.value) {
     return;
+}
 }
 
     const name = document.createElement("h3");
