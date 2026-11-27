@@ -31,8 +31,7 @@ function renderPatients() {
   list.replaceChildren();
 
   // TODO 5: Select all patient elements from xmlDocument.
-  const patients = [ xmlDocument.querySelectorAll("patient")];
-
+  const patients = xmlDocument.querySelectorAll("patient");
   patients.forEach((patient) => {
     const status = patient.getAttribute("status");
 
